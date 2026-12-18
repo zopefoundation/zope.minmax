@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.minmax"
-version = "4.1.dev0"
+version = "4.1"
 description = "Homogeneous values favoring maximum or minimum for ZODB conflict resolution"
 license = "ZPL-2.1"
 classifiers = [
